@@ -23,3 +23,4 @@ shadowsocksr目录内，对userapiconfig.py里以下内容进行相应修改：
 python mujson_mgr.py
 
 Example：python mujson_mgr.py -a -u user_02 -p 10002 -k password -m aes-256-cfb -O origin -t 200
+-t 200 可用200G流量  
