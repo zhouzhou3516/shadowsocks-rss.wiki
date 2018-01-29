@@ -1,5 +1,5 @@
 # 基本库安装
-centos：
+centos：  
 yum install python-setuptools && easy_install pip  
 yum install git  
 # 获取源码
@@ -22,4 +22,4 @@ shadowsocksr目录内，对userapiconfig.py里以下内容进行相应修改：
 接着，通过使用脚本mujson_mgr.py添加端口及相应的加密、协议、混淆等配置，具体方法通过执行以下命令查看该脚本的说明及提示：
 python mujson_mgr.py
 
-Example：python mujson_mgr.py -a -u user_02 -p 1000* -k password -m aes-256-cfb -O origin -t 200
+Example：python mujson_mgr.py -a -u user_02 -p 10002 -k password -m aes-256-cfb -O origin -t 200
